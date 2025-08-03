@@ -1,4 +1,4 @@
-module github.com/mattermost/mattermost-plugin-starter-template
+module github.com/aglebionek/mm-plugins
 
 go 1.24.3
 
